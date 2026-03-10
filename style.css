@@ -1,0 +1,616 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+/* new floating positions */
+
+.p5{
+
+top:120px;
+left:40%;
+
+transform:rotate(-5deg);
+
+}
+
+.p6{
+
+bottom:120px;
+right:10%;
+
+transform:rotate(7deg);
+
+}
+
+/* video polaroid */
+
+.video-polaroid{
+
+top:320px;
+left:45%;
+
+transform:rotate(3deg);
+
+}
+.polaroid video{
+
+width:100%;
+height:200px;
+
+object-fit:cover;
+
+border-radius:3px;
+
+}
+
+/* LOADER */
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+
+background:linear-gradient(
+135deg,
+#2563eb 0%,
+#3b82f6 30%,
+#60a5fa 40%,
+#ff7eb3 60%,
+#fbbf24 80%,
+#34d399 100%
+);
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+
+z-index:9999;
+overflow:hidden;
+}
+
+.loader-title{
+font-family:'Pacifico';
+font-size:60px;
+}
+
+.loader-name{
+font-size:40px;
+margin-bottom:30px;
+}
+
+.cake-area{
+position:relative;
+width:200px;
+height:120px;
+margin:auto;
+}
+
+/* cake */
+
+.cake{
+display:flex;
+width:200px;
+height:80px;
+position:absolute;
+bottom:0;
+}
+
+.cake-left,
+.cake-right{
+width:50%;
+height:100%;
+background:linear-gradient(#60a5fa,#2563eb);
+border-radius:10px;
+transition:1s;
+}
+
+/* candle */
+
+.candle{
+position:absolute;
+width:10px;
+height:35px;
+background:white;
+top:-35px;
+left:95px;
+}
+
+.candle::after{
+content:"";
+width:10px;
+height:10px;
+background:orange;
+border-radius:50%;
+position:absolute;
+top:-10px;
+animation:flame 0.7s infinite alternate;
+}
+
+@keyframes flame{
+from{transform:scale(1)}
+to{transform:scale(1.3)}
+}
+
+/* knife */
+
+.knife{
+position:absolute;
+top:-40px;
+left:80px;
+font-size:40px;
+transition:1s;
+}
+
+.cut .knife{
+top:20px;
+}
+
+.cut .cake-left{
+transform:translateX(-40px) rotate(-10deg);
+}
+
+.cut .cake-right{
+transform:translateX(40px) rotate(10deg);
+}
+
+#cutCake{
+margin-top:30px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+background:linear-gradient(45deg,#3b82f6,#f472b6,#fbbf24);
+color:white;
+cursor:pointer;
+}
+
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.hero-card{
+max-width:700px;
+padding:50px;
+border-radius:25px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+}
+
+.birthday-title{
+font-size:55px;
+background:linear-gradient(90deg,#60a5fa,#dbeafe);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.name{
+font-size:48px;
+color:#93c5fd;
+}
+
+.tagline{
+color:#dbeafe;
+}
+
+.highlight{
+font-size:22px;
+color:#93c5fd;
+}
+
+
+/* GALLERY */
+
+.gallery{
+padding:70px 10%;
+}
+
+.memory-grid{
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+grid-template-rows:260px 260px;
+gap:20px;
+}
+
+.big{
+grid-row:1/3;
+overflow:hidden;
+border-radius:20px;
+}
+
+.small,
+.video{
+overflow:hidden;
+border-radius:20px;
+}
+
+.big img,
+.small img,
+.video video{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.video{
+grid-column:2/4;
+}
+
+
+/* POLAROID GALLERY */
+
+.polaroid-container{
+
+position:relative;
+height:700px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+perspective:1000px;
+
+}
+
+/* polaroid card */
+
+.polaroid{
+
+position:absolute;
+
+width:220px;
+
+background:white;
+padding:12px 12px 25px;
+
+border-radius:5px;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.5);
+
+transition:0.4s;
+
+transform-style:preserve-3d;
+
+}
+
+/* images */
+
+.polaroid img,
+.polaroid video{
+
+width:100%;
+height:200px;
+
+object-fit:cover;
+
+}
+
+/* caption */
+
+.polaroid p{
+
+color:black;
+
+margin-top:8px;
+
+font-size:14px;
+
+font-weight:500;
+
+}
+
+/* floating positions */
+
+.p1{
+
+top:50px;
+left:15%;
+
+transform:rotate(-12deg);
+
+}
+
+.p2{
+
+top:100px;
+right:15%;
+
+transform:rotate(10deg);
+
+}
+
+.p3{
+
+bottom:100px;
+left:25%;
+
+transform:rotate(6deg);
+
+}
+
+.p4{
+
+bottom:80px;
+right:25%;
+
+transform:rotate(-8deg);
+
+}
+
+.video-polaroid{
+
+top:250px;
+
+transform:rotate(-3deg);
+
+}
+
+/* hover animation */
+
+.polaroid:hover{
+
+transform:scale(1.15) rotate(0deg);
+
+z-index:10;
+
+box-shadow:0 30px 70px rgba(0,0,0,0.6);
+
+}
+
+/* floating motion */
+
+@keyframes floatPhoto{
+
+0%{transform:translateY(0px)}
+
+50%{transform:translateY(-15px)}
+
+100%{transform:translateY(0px)}
+
+}
+
+.polaroid{
+
+animation:floatPhoto 6s ease-in-out infinite;
+
+}
+/* MESSAGE */
+
+.message{
+max-width:800px;
+margin:auto;
+padding:60px 20px;
+line-height:1.8;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+color:#cbd5f5;
+}
+
+
+/* FLOATING DECOR */
+
+.floating{
+position:absolute;
+font-size:30px;
+animation:float 6s infinite ease-in-out;
+}
+
+.heart{top:10%;left:5%;}
+.cakeFloat{top:20%;right:5%;}
+.star{bottom:15%;left:10%;}
+.star2{top:50%;right:10%;}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+100%{transform:translateY(0)}
+}
+
+
+/* CONFETTI */
+
+.confetti{
+position:absolute;
+width:8px;
+height:8px;
+animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+0%{transform:translateY(-20px)}
+100%{transform:translateY(800px)}
+}
+
+
+/* FIREWORKS */
+
+#fireworks{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 1024px){
+
+/* hero */
+
+.hero-card{
+padding:40px;
+max-width:90%;
+}
+
+.birthday-title{
+font-size:40px;
+}
+
+.name{
+font-size:36px;
+}
+
+/* gallery container height */
+
+.polaroid-container{
+height:900px;
+}
+
+}
+
+
+/* =========================
+PHONE DEVICES
+========================= */
+
+@media (max-width: 768px){
+
+body{
+text-align:center;
+}
+
+/* hero */
+
+.hero{
+padding:20px;
+height:auto;
+}
+
+.hero-card{
+padding:30px;
+}
+
+.birthday-title{
+font-size:32px;
+}
+
+.name{
+font-size:30px;
+}
+
+.tagline{
+font-size:16px;
+}
+
+/* gallery */
+
+.gallery{
+padding:50px 20px;
+}
+
+.gallery h2{
+font-size:28px;
+}
+
+/* polaroid size */
+
+.polaroid{
+width:160px;
+padding:8px 8px 18px;
+}
+
+.polaroid img,
+.polaroid video{
+height:140px;
+}
+
+/* reposition floating photos */
+
+.p1{top:20px; left:5%;}
+.p2{top:60px; right:5%;}
+.p3{bottom:220px; left:10%;}
+.p4{bottom:160px; right:10%;}
+.p5{top:260px; left:30%;}
+.p6{bottom:40px; right:30%;}
+.video-polaroid{top:420px; left:25%;}
+
+/* container height */
+
+.polaroid-container{
+height:1000px;
+}
+
+/* message */
+
+.message{
+font-size:16px;
+padding:30px 20px;
+}
+
+}
+
+
+/* =========================
+SMALL PHONES
+========================= */
+
+@media (max-width: 480px){
+
+/* titles */
+
+.loader-title{
+font-size:36px;
+}
+
+.loader-name{
+font-size:26px;
+}
+
+/* hero */
+
+.birthday-title{
+font-size:26px;
+}
+
+.name{
+font-size:24px;
+}
+
+.tagline{
+font-size:14px;
+}
+
+/* polaroid smaller */
+
+.polaroid{
+width:140px;
+}
+
+.polaroid img,
+.polaroid video{
+height:120px;
+}
+
+/* container height */
+
+.polaroid-container{
+height:1100px;
+}
+
+/* footer */
+
+footer{
+font-size:14px;
+}
+
+}
